@@ -3,12 +3,10 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { createBattle, joinBattle } from '@/hooks/use-battle';
-import { usePlayLearnStore } from '@/components/shared/PlayLearnStore';
 import { ChildScreen } from '@/components/shared/AppShell';
 
 export default function BattleLobby() {
   const router = useRouter();
-  const { currentProfile } = usePlayLearnStore();
   const [battleId, setBattleId] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -17,7 +15,7 @@ export default function BattleLobby() {
     setBusy(true);
     setError('');
     try {
-      const battle = await createBattle(currentProfile.currentLevelId);
+      const battle = await createBattle('battle-vocabulary');
       router.push(`/battle/${battle.id}`);
     } catch (requestError) {
       setError(requestError instanceof Error ? requestError.message : '暂时无法创建对局');

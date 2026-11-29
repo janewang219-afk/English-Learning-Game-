@@ -80,6 +80,8 @@ async function runBattleTransaction<T>(
     try {
       return await prisma.$transaction(callback, {
         isolationLevel: Prisma.TransactionIsolationLevel.Serializable,
+        maxWait: 10000,
+        timeout: 30000,
       });
     } catch (error) {
       const retryable = isKnownPrismaError(error, 'P2034')
@@ -171,7 +173,9 @@ function buildRoundSpecs(level: LevelWithItems): RoundSpec[] {
     specs.push({
       roundNo: index + 1,
       itemId: item.id,
-      prompt: promptForGameType(level.gameType),
+      prompt: level.id === 'battle-vocabulary'
+        ? `选出“${({ cat: '猫', dog: '狗', bird: '鸟', rabbit: '兔子', fish: '鱼', mouse: '老鼠', window: '窗户', lamp: '灯', sofa: '沙发' } as Record<string, string>)[item.id] ?? item.word}”对应的英文单词`
+        : promptForGameType(level.gameType),
       options,
       correctOptionId: correctOption.id,
     });
@@ -463,9 +467,8 @@ export async function setBattleReady(childProfileId: string, battleId: string, r
     if (claimed.count !== 1) return;
 
     const deadline = new Date(now.getTime() + participant.battle.roundDurationSec * 1000);
-    for (const spec of specs) {
-      await transaction.battleRound.create({
-        data: {
+    await transaction.battleRound.createMany({
+        data: specs.map(spec => ({
           battleId,
           roundNo: spec.roundNo,
           itemId: spec.itemId,
@@ -474,9 +477,8 @@ export async function setBattleReady(childProfileId: string, battleId: string, r
           correctOptionId: spec.correctOptionId,
           startedAt: spec.roundNo === 1 ? now : null,
           deadlineAt: spec.roundNo === 1 ? deadline : null,
-        },
+        })),
       });
-    }
   });
   return getBattleState(battleId, childProfileId);
 }
