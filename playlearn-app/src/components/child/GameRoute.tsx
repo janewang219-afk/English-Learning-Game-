@@ -7,7 +7,7 @@ import { DEMO_LEVELS } from '@/lib/demo-data';
 import { usePlayLearnStore } from '@/components/shared/PlayLearnStore';
 import { ChildScreen } from '@/components/shared/AppShell';
 import Icon from '@/components/shared/Icon';
-import GameDispatcher from './game';
+import GameDispatcher from './game/TextbookGame';
 
 const gameTypes: GameType[] = ['listen_pick', 'drag_spell', 'read_aloud', 'follow_instruction'];
 
@@ -20,7 +20,7 @@ export default function GameRoute({ gameType, levelId, sessionId }: { gameType: 
   const level = DEMO_LEVELS.find((entry) => entry.id === levelId);
   const fallbackLevel = DEMO_LEVELS[2];
   const currentLevel = DEMO_LEVELS.find((entry) => entry.id === currentProfile.currentLevelId);
-  const isUnlocked = Boolean(level && currentLevel && level.themeId === 'animals' && level.order <= currentLevel.order);
+  const isUnlocked = Boolean(level && currentLevel && DEMO_LEVELS.indexOf(level) <= DEMO_LEVELS.indexOf(currentLevel));
   const resolvedLevel = level ?? fallbackLevel;
   const [remainingSec, setRemainingSec] = useState(settings.sessionTimeLimitMin * 60);
 

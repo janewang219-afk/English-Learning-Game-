@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 import {
+  battleAnswerSchema,
   childCreateSchema,
   registerSchema,
   sessionSyncSchema,
@@ -44,6 +45,13 @@ test('offline session sync requires an idempotency key and validates mastery bou
   });
   assert.equal(valid.success, true);
   assert.equal(sessionSyncSchema.safeParse({ clientSyncId: 'sync-1', masteryUpdates: [{ masteryScore: 120 }] }).success, false);
+});
+
+test('battle answer payload cannot carry client-side identity or judgment fields', () => {
+  assert.equal(battleAnswerSchema.safeParse({ roundNo: 1, optionId: 'option-1' }).success, true);
+  assert.equal(battleAnswerSchema.safeParse({ roundNo: 1, optionId: 'option-1', playerId: 'other-player' }).success, false);
+  assert.equal(battleAnswerSchema.safeParse({ roundNo: 1, optionId: 'option-1', isCorrect: true, score: 100 }).success, false);
+  assert.equal(battleAnswerSchema.safeParse({ roundNo: 11, optionId: 'option-1' }).success, false);
 });
 
 test('JWT helpers preserve roles and token types', () => {

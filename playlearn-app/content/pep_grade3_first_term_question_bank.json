@@ -1,0 +1,3412 @@
+[
+  {
+    "id": "pep-grade3-first-term-2024-u1-q01",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "letters_and_sounds",
+    "position": 1,
+    "question_type": "fill_blank",
+    "prompt": "把字母按顺序补全  A  __  C  __。",
+    "options": null,
+    "answer": [
+      "B",
+      "D"
+    ],
+    "answer_text": "B，D",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q02",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "letters_and_sounds",
+    "position": 2,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 arm 相同的一项  A. apple  B. ear  C. dog。",
+    "options": [
+      "apple",
+      "ear",
+      "dog"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q03",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "letters_and_sounds",
+    "position": 3,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 mouth 相同的一项  A. cat  B. map  C. dog。",
+    "options": [
+      "cat",
+      "map",
+      "dog"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q04",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "letters_and_sounds",
+    "position": 4,
+    "question_type": "short_answer",
+    "prompt": "从下列单词中找出以 D 开头的单词  ear  dog  hand。",
+    "options": null,
+    "answer": "dog",
+    "answer_text": "dog",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q05",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "vocabulary",
+    "position": 5,
+    "question_type": "multiple_choice",
+    "prompt": "“耳朵”用英语怎么说  A. eye  B. ear  C. arm。",
+    "options": [
+      "eye",
+      "ear",
+      "arm"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q06",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "vocabulary",
+    "position": 6,
+    "question_type": "fill_blank",
+    "prompt": "We use our ______ to smile.  A. mouth  B. hand  C. ear。",
+    "options": [
+      "mouth",
+      "hand",
+      "ear"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q07",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "vocabulary",
+    "position": 7,
+    "question_type": "fill_blank",
+    "prompt": "I can ______ my toy with you.  A. share  B. goodbye  C. listen。",
+    "options": [
+      "share",
+      "goodbye",
+      "listen"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q08",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "vocabulary",
+    "position": 8,
+    "question_type": "multiple_choice",
+    "prompt": "选出与 nice 同类的词  A. good  B. arm  C. toy。",
+    "options": [
+      "good",
+      "arm",
+      "toy"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q09",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "sentences",
+    "position": 9,
+    "question_type": "fill_blank",
+    "prompt": "补全对话  —Hello! My name is Tom.  —Hi! ______ name is Lily.  A. My  B. I  C. Me。",
+    "options": [
+      "My",
+      "I",
+      "Me"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q10",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "sentences",
+    "position": 10,
+    "question_type": "fill_blank",
+    "prompt": "—Nice to meet you.  —______  A. Goodbye.  B. Nice to meet you too.  C. Thank you.。",
+    "options": [
+      "Goodbye.",
+      "Nice to meet you too.",
+      "Thank you."
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q11",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "sentences",
+    "position": 11,
+    "question_type": "multiple_choice",
+    "prompt": "根据情境选择表达：第一次见到新同学时说什么  A. Nice to meet you.  B. Sit down.  C. Open your book.。",
+    "options": [
+      "Nice to meet you.",
+      "Sit down.",
+      "Open your book."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q12",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "sentences",
+    "position": 12,
+    "question_type": "fill_blank",
+    "prompt": "把句子补完整  I can listen, ______ and help.  A. smile  B. arm  C. mouth。",
+    "options": [
+      "smile",
+      "arm",
+      "mouth"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q13",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "sentences",
+    "position": 13,
+    "question_type": "fill_blank",
+    "prompt": "把句子补完整  We can share ______.  A. toys  B. eyes  C. ears。",
+    "options": [
+      "toys",
+      "eyes",
+      "ears"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q14",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "reading",
+    "position": 14,
+    "question_type": "true_false",
+    "prompt": "阅读短文并判断正误。Hi, I am Amy. I meet Ben at school. We say hi and smile. Amy has a new toy. She shares it with Ben. Ben says thanks.  (1) Amy and Ben meet at school. (2) Amy shares a toy. (3) Ben says goodbye.。",
+    "options": null,
+    "answer": [
+      "T",
+      "T",
+      "F"
+    ],
+    "answer_text": "(1) T  (2) T  (3) F",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q15",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "reading",
+    "position": 15,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What does Amy have?",
+    "options": null,
+    "answer": "She has a new toy.",
+    "answer_text": "She has a new toy.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q16",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "reading",
+    "position": 16,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：Are Amy and Ben good friends?",
+    "options": null,
+    "answer": "Yes, they are.",
+    "answer_text": "Yes, they are.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q17",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "listening_and_speaking",
+    "position": 17,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：Leo says his name is ______.  A. Leo  B. Ben  C. Tom。",
+    "options": [
+      "Leo",
+      "Ben",
+      "Tom"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：Hello! My name is Leo. Nice to meet you. I have a toy. I can smile, listen and help. Goodbye!",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q18",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "listening_and_speaking",
+    "position": 18,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：Leo can ______.  A. smile, listen and help  B. run and jump  C. draw and sing。",
+    "options": [
+      "smile, listen and help",
+      "run and jump",
+      "draw and sing"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：Hello! My name is Leo. Nice to meet you. I have a toy. I can smile, listen and help. Goodbye!",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q19",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "listening_and_speaking",
+    "position": 19,
+    "question_type": "speaking",
+    "prompt": "口语任务：用 3 句英语介绍自己，并向同伴问好。可使用 Hello! My name is … Nice to meet you.。",
+    "options": null,
+    "answer": "参考：Hello! My name is Amy. Nice to meet you.",
+    "answer_text": "参考：Hello! My name is Amy. Nice to meet you.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u1-q20",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 1,
+    "unit_title": "Making friends",
+    "section": "listening_and_speaking",
+    "position": 20,
+    "question_type": "writing",
+    "prompt": "写一写：用英语写出“我的名字是 Amy。很高兴认识你。”",
+    "options": null,
+    "answer": "参考：Hello! My name is Amy. Nice to meet you.",
+    "answer_text": "参考：Hello! My name is Amy. Nice to meet you.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-1"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q01",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "letters_and_sounds",
+    "position": 1,
+    "question_type": "fill_blank",
+    "prompt": "把字母按顺序补全  E  __  G  __。",
+    "options": null,
+    "answer": [
+      "F",
+      "H"
+    ],
+    "answer_text": "F，H",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q02",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "letters_and_sounds",
+    "position": 2,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 family 相同的一项  A. fish  B. apple  C. dog。",
+    "options": [
+      "fish",
+      "apple",
+      "dog"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q03",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "letters_and_sounds",
+    "position": 3,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 grandma 相同的一项  A. hand  B. girl  C. ear。",
+    "options": [
+      "hand",
+      "girl",
+      "ear"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q04",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "letters_and_sounds",
+    "position": 4,
+    "question_type": "short_answer",
+    "prompt": "从下列单词中找出以 H 开头的单词  aunt  hand  eye。",
+    "options": null,
+    "answer": "hand",
+    "answer_text": "hand",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q05",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "vocabulary",
+    "position": 5,
+    "question_type": "multiple_choice",
+    "prompt": "“奶奶”用英语怎么说  A. grandma  B. grandpa  C. aunt。",
+    "options": [
+      "grandma",
+      "grandpa",
+      "aunt"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q06",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "vocabulary",
+    "position": 6,
+    "question_type": "fill_blank",
+    "prompt": "My mother’s son is my ______.  A. brother  B. sister  C. cousin。",
+    "options": [
+      "brother",
+      "sister",
+      "cousin"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q07",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "vocabulary",
+    "position": 7,
+    "question_type": "multiple_choice",
+    "prompt": "“堂表兄弟姐妹”用英语怎么说  A. uncle  B. cousin  C. baby。",
+    "options": [
+      "uncle",
+      "cousin",
+      "baby"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q08",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "vocabulary",
+    "position": 8,
+    "question_type": "multiple_choice",
+    "prompt": "选出与 big 相反的词  A. small  B. same  C. nice。",
+    "options": [
+      "small",
+      "same",
+      "nice"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q09",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "sentences",
+    "position": 9,
+    "question_type": "multiple_choice",
+    "prompt": "看见近处的奶奶，应该说  A. This is my grandma.  B. That is my grandma.  C. Is this my grandma?。",
+    "options": [
+      "This is my grandma.",
+      "That is my grandma.",
+      "Is this my grandma?"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q10",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "sentences",
+    "position": 10,
+    "question_type": "fill_blank",
+    "prompt": "—Is that your brother?  —______  A. Yes, it is.  B. Yes, I do.  C. No, I don’t.。",
+    "options": [
+      "Yes, it is.",
+      "Yes, I do.",
+      "No, I don’t."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q11",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "sentences",
+    "position": 11,
+    "question_type": "fill_blank",
+    "prompt": "—Is this your sister?  —No, ______ my cousin.  A. it’s  B. he’s  C. they’re。",
+    "options": [
+      "it’s",
+      "he’s",
+      "they’re"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q12",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "sentences",
+    "position": 12,
+    "question_type": "fill_blank",
+    "prompt": "补全句子  I ______ a small family.  A. have  B. am  C. is。",
+    "options": [
+      "have",
+      "am",
+      "is"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q13",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "sentences",
+    "position": 13,
+    "question_type": "multiple_choice",
+    "prompt": "选择合适的句子完成意思：家庭大小不同，但家人的爱是相同的。  A. Families are different, but family love is the same.  B. Families are small and blue.  C. Family members can fly.。",
+    "options": [
+      "Families are different, but family love is the same.",
+      "Families are small and blue.",
+      "Family members can fly."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q14",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "reading",
+    "position": 14,
+    "question_type": "true_false",
+    "prompt": "阅读短文并判断正误。Leo lives with his dad and grandma. Mei lives with her mum, aunt and cousin. Their families are different. They all love their families.  (1) Leo lives with his grandma. (2) Mei lives with her uncle. (3) Both children love their families.。",
+    "options": null,
+    "answer": [
+      "T",
+      "F",
+      "T"
+    ],
+    "answer_text": "(1) T  (2) F  (3) T",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q15",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "reading",
+    "position": 15,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：Who lives with Mei?",
+    "options": null,
+    "answer": "Her mum, aunt and cousin live with her.",
+    "answer_text": "Her mum, aunt and cousin live with her.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q16",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "reading",
+    "position": 16,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：Are the two families the same?",
+    "options": null,
+    "answer": "No, they are different.",
+    "answer_text": "No, they are different.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q17",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "listening_and_speaking",
+    "position": 17,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker has a ______ family.  A. big  B. small  C. blue。",
+    "options": [
+      "big",
+      "small",
+      "blue"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：Look! This is my family. I have a big family. I live with my mum, dad and little brother. This is my grandma too. We love each other.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q18",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "listening_and_speaking",
+    "position": 18,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker lives with a mum, dad and ______.  A. brother  B. tiger  C. teacher。",
+    "options": [
+      "brother",
+      "tiger",
+      "teacher"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：Look! This is my family. I have a big family. I live with my mum, dad and little brother. This is my grandma too. We love each other.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q19",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "listening_and_speaking",
+    "position": 19,
+    "question_type": "speaking",
+    "prompt": "口语任务：拿一张全家福或画一个简单家谱，用英语介绍至少 3 位家人。",
+    "options": null,
+    "answer": "参考：This is my mum. This is my dad. This is my brother.",
+    "answer_text": "参考：This is my mum. This is my dad. This is my brother.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u2-q20",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 2,
+    "unit_title": "Different families",
+    "section": "listening_and_speaking",
+    "position": 20,
+    "question_type": "writing",
+    "prompt": "写一写：用 This is... 介绍你的妈妈、爸爸和兄弟或姐妹中的三位。",
+    "options": null,
+    "answer": "参考：This is my mum. This is my dad. This is my brother.",
+    "answer_text": "参考：This is my mum. This is my dad. This is my brother.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-2"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q01",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "letters_and_sounds",
+    "position": 1,
+    "question_type": "fill_blank",
+    "prompt": "把字母按顺序补全  I  __  K  __。",
+    "options": null,
+    "answer": [
+      "J",
+      "L"
+    ],
+    "answer_text": "J，L",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q02",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "letters_and_sounds",
+    "position": 2,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 lion 相同的一项  A. leaf  B. panda  C. apple。",
+    "options": [
+      "leaf",
+      "panda",
+      "apple"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q03",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "letters_and_sounds",
+    "position": 3,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 rabbit 相同的一项  A. dog  B. red  C. tiger。",
+    "options": [
+      "dog",
+      "red",
+      "tiger"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q04",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "letters_and_sounds",
+    "position": 4,
+    "question_type": "short_answer",
+    "prompt": "从下列单词中找出以 L 开头的单词  fish  lion  cat。",
+    "options": null,
+    "answer": "lion",
+    "answer_text": "lion",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q05",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "vocabulary",
+    "position": 5,
+    "question_type": "multiple_choice",
+    "prompt": "“宠物”用英语怎么说  A. pet  B. zoo  C. fox。",
+    "options": [
+      "pet",
+      "zoo",
+      "fox"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q06",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "vocabulary",
+    "position": 6,
+    "question_type": "multiple_choice",
+    "prompt": "选出属于宠物的一项  A. cat  B. giraffe  C. elephant。",
+    "options": [
+      "cat",
+      "giraffe",
+      "elephant"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q07",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "vocabulary",
+    "position": 7,
+    "question_type": "multiple_choice",
+    "prompt": "选出属于野生动物的一项  A. rabbit  B. panda  C. dog。",
+    "options": [
+      "rabbit",
+      "panda",
+      "dog"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q08",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "vocabulary",
+    "position": 8,
+    "question_type": "fill_blank",
+    "prompt": "The giraffe is ______.  A. tall  B. small  C. blue。",
+    "options": [
+      "tall",
+      "small",
+      "blue"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q09",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "sentences",
+    "position": 9,
+    "question_type": "fill_blank",
+    "prompt": "—Do you have a pet?  —______  A. Yes, I do.  B. Yes, it is.  C. Yes, I am.。",
+    "options": [
+      "Yes, I do.",
+      "Yes, it is.",
+      "Yes, I am."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q10",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "sentences",
+    "position": 10,
+    "question_type": "fill_blank",
+    "prompt": "—Do you have a cat?  —No, ______.  A. I don’t  B. I’m not  C. it isn’t。",
+    "options": [
+      "I don’t",
+      "I’m not",
+      "it isn’t"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q11",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "sentences",
+    "position": 11,
+    "question_type": "fill_blank",
+    "prompt": "—What’s that?  —______  A. It’s a fox.  B. It’s fox.  C. They are fox.。",
+    "options": [
+      "It’s a fox.",
+      "It’s fox.",
+      "They are fox."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q12",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "sentences",
+    "position": 12,
+    "question_type": "multiple_choice",
+    "prompt": "选择合适的回答：Let’s go to the zoo!  A. Great!  B. I’m five.  C. It’s red.。",
+    "options": [
+      "Great!",
+      "I’m five.",
+      "It’s red."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q13",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "sentences",
+    "position": 13,
+    "question_type": "fill_blank",
+    "prompt": "补全句子  I ______ cats.  A. like  B. likes  C. liking。",
+    "options": [
+      "like",
+      "likes",
+      "liking"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q14",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "reading",
+    "position": 14,
+    "question_type": "true_false",
+    "prompt": "阅读短文并判断正误。Tom has a pet cat called Coco. Coco is cute. Tom also likes dogs. On Sunday, Tom goes to the zoo with his friend. They see a panda, a monkey and a tall giraffe.  (1) Coco is a dog. (2) Tom likes dogs. (3) They see a giraffe.。",
+    "options": null,
+    "answer": [
+      "F",
+      "T",
+      "T"
+    ],
+    "answer_text": "(1) F  (2) T  (3) T",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q15",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "reading",
+    "position": 15,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What pet does Tom have?",
+    "options": null,
+    "answer": "He has a cat.",
+    "answer_text": "He has a cat.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q16",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "reading",
+    "position": 16,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What animals do they see at the zoo?",
+    "options": null,
+    "answer": "A panda, a monkey and a giraffe.",
+    "answer_text": "A panda, a monkey and a giraffe.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q17",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "listening_and_speaking",
+    "position": 17,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker has a ______.  A. rabbit  B. panda  C. lion。",
+    "options": [
+      "rabbit",
+      "panda",
+      "lion"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I have a pet rabbit. It is cute. It can hop. I like rabbits. At the zoo I see a fast lion.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q18",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "listening_and_speaking",
+    "position": 18,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The rabbit can ______.  A. hop  B. fly  C. swim。",
+    "options": [
+      "hop",
+      "fly",
+      "swim"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I have a pet rabbit. It is cute. It can hop. I like rabbits. At the zoo I see a fast lion.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q19",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "listening_and_speaking",
+    "position": 19,
+    "question_type": "speaking",
+    "prompt": "口语任务：选择一种动物，用 2 至 3 句英语说出它的名字、特征或你的喜好。",
+    "options": null,
+    "answer": "参考：This is a panda. It is cute. I like pandas.",
+    "answer_text": "参考：This is a panda. It is cute. I like pandas.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u3-q20",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 3,
+    "unit_title": "Amazing animals",
+    "section": "listening_and_speaking",
+    "position": 20,
+    "question_type": "writing",
+    "prompt": "写一写：用一句话描述一只可爱的熊猫。",
+    "options": null,
+    "answer": "参考：This is a panda. It is cute. I like pandas.",
+    "answer_text": "参考：This is a panda. It is cute. I like pandas.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-3"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q01",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "letters_and_sounds",
+    "position": 1,
+    "question_type": "fill_blank",
+    "prompt": "把字母按顺序补全  M  __  O  __。",
+    "options": null,
+    "answer": [
+      "N",
+      "P"
+    ],
+    "answer_text": "N，P",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q02",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "letters_and_sounds",
+    "position": 2,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 map 相同的一项  A. mum  B. orange  C. pen。",
+    "options": [
+      "mum",
+      "orange",
+      "pen"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q03",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "letters_and_sounds",
+    "position": 3,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 orange 相同的一项  A. new  B. apple  C. pen。",
+    "options": [
+      "new",
+      "apple",
+      "pen"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q04",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "letters_and_sounds",
+    "position": 4,
+    "question_type": "short_answer",
+    "prompt": "从下列单词中找出以 P 开头的单词  fan  orange  pen。",
+    "options": null,
+    "answer": "pen",
+    "answer_text": "pen",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q05",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "vocabulary",
+    "position": 5,
+    "question_type": "multiple_choice",
+    "prompt": "“葡萄”用英语怎么说  A. grapes  B. grass  C. flowers。",
+    "options": [
+      "grapes",
+      "grass",
+      "flowers"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q06",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "vocabulary",
+    "position": 6,
+    "question_type": "fill_blank",
+    "prompt": "Plants need air, ______ and sun.  A. water  B. toy  C. ear。",
+    "options": [
+      "water",
+      "toy",
+      "ear"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q07",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "vocabulary",
+    "position": 7,
+    "question_type": "fill_blank",
+    "prompt": "We can ______ the flowers.  A. water  B. listen  C. say。",
+    "options": [
+      "water",
+      "listen",
+      "say"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q08",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "vocabulary",
+    "position": 8,
+    "question_type": "fill_blank",
+    "prompt": "Apple trees can give us ______.  A. apples  B. eyes  C. numbers。",
+    "options": [
+      "apples",
+      "eyes",
+      "numbers"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q09",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "sentences",
+    "position": 9,
+    "question_type": "fill_blank",
+    "prompt": "—Do you like apples?  —______  A. Yes, I do.  B. Yes, it is.  C. Yes, I am.。",
+    "options": [
+      "Yes, I do.",
+      "Yes, it is.",
+      "Yes, I am."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q10",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "sentences",
+    "position": 10,
+    "question_type": "fill_blank",
+    "prompt": "—Do you like bananas?  —No, I ______.  A. don’t  B. am not  C. isn’t。",
+    "options": [
+      "don’t",
+      "am not",
+      "isn’t"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q11",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "sentences",
+    "position": 11,
+    "question_type": "multiple_choice",
+    "prompt": "选择正确的句子  A. Plants need air, water and sun.  B. Plants needs air, water and sun.  C. Plant need airs.。",
+    "options": [
+      "Plants need air, water and sun.",
+      "Plants needs air, water and sun.",
+      "Plant need airs."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q12",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "sentences",
+    "position": 12,
+    "question_type": "multiple_choice",
+    "prompt": "How can we help plants?  A. We can plant new trees.  B. We can eat the grass.  C. We can cut the flowers.。",
+    "options": [
+      "We can plant new trees.",
+      "We can eat the grass.",
+      "We can cut the flowers."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q13",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "sentences",
+    "position": 13,
+    "question_type": "fill_blank",
+    "prompt": "根据中文补全  我们需要植物来生活。We need ______ to live.  A. plants  B. toys  C. colours。",
+    "options": [
+      "plants",
+      "toys",
+      "colours"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q14",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "reading",
+    "position": 14,
+    "question_type": "true_false",
+    "prompt": "阅读短文并判断正误。At our school garden, there is an apple tree and some flowers. Plants need air, water and sun. We water the flowers and plant new trees. The apple tree gives us apples.  (1) There is an apple tree in the garden. (2) Plants need only water. (3) The tree gives us apples.。",
+    "options": null,
+    "answer": [
+      "T",
+      "F",
+      "T"
+    ],
+    "answer_text": "(1) T  (2) F  (3) T",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q15",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "reading",
+    "position": 15,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What do the plants need?",
+    "options": null,
+    "answer": "Air, water and sun.",
+    "answer_text": "Air, water and sun.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q16",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "reading",
+    "position": 16,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What can the children do?",
+    "options": null,
+    "answer": "They can water the flowers and plant new trees.",
+    "answer_text": "They can water the flowers and plant new trees.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q17",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "listening_and_speaking",
+    "position": 17,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker likes ______.  A. grapes and oranges  B. bananas and grass  C. trees and toys。",
+    "options": [
+      "grapes and oranges",
+      "bananas and grass",
+      "trees and toys"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I like grapes and oranges. I do not like bananas. There is a small tree in our garden. It needs air, water and sun.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q18",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "listening_and_speaking",
+    "position": 18,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker does not like ______.  A. bananas  B. apples  C. grapes。",
+    "options": [
+      "bananas",
+      "apples",
+      "grapes"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I like grapes and oranges. I do not like bananas. There is a small tree in our garden. It needs air, water and sun.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q19",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "listening_and_speaking",
+    "position": 19,
+    "question_type": "speaking",
+    "prompt": "口语任务：选择一种植物，说出它需要什么，以及我们能为它做什么。",
+    "options": null,
+    "answer": "参考：Plants need air, water and sun. We can water the tree.",
+    "answer_text": "参考：Plants need air, water and sun. We can water the tree.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u4-q20",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 4,
+    "unit_title": "Plants around us",
+    "section": "listening_and_speaking",
+    "position": 20,
+    "question_type": "writing",
+    "prompt": "写一写：写出一句植物需要什么和一句我们能做什么。",
+    "options": null,
+    "answer": "参考：Plants need air, water and sun. We can water the tree.",
+    "answer_text": "参考：Plants need air, water and sun. We can water the tree.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-4"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q01",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "letters_and_sounds",
+    "position": 1,
+    "question_type": "fill_blank",
+    "prompt": "把字母按顺序补全  Q  __  S  __  U。",
+    "options": null,
+    "answer": [
+      "R",
+      "T"
+    ],
+    "answer_text": "R，T",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q02",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "letters_and_sounds",
+    "position": 2,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 quiet 相同的一项  A. queen  B. red  C. bus。",
+    "options": [
+      "queen",
+      "red",
+      "bus"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q03",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "letters_and_sounds",
+    "position": 3,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 red 相同的一项  A. ruler  B. see  C. up。",
+    "options": [
+      "ruler",
+      "see",
+      "up"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q04",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "letters_and_sounds",
+    "position": 4,
+    "question_type": "short_answer",
+    "prompt": "从下列单词中找出以 U 开头的单词  sit  up  run。",
+    "options": null,
+    "answer": "up",
+    "answer_text": "up",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q05",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "vocabulary",
+    "position": 5,
+    "question_type": "multiple_choice",
+    "prompt": "“紫色”用英语怎么说  A. purple  B. pink  C. brown。",
+    "options": [
+      "purple",
+      "pink",
+      "brown"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q06",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "vocabulary",
+    "position": 6,
+    "question_type": "fill_blank",
+    "prompt": "The sea is often ______.  A. blue  B. yellow  C. black。",
+    "options": [
+      "blue",
+      "yellow",
+      "black"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q07",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "vocabulary",
+    "position": 7,
+    "question_type": "fill_blank",
+    "prompt": "A banana is often ______.  A. yellow  B. purple  C. brown。",
+    "options": [
+      "yellow",
+      "purple",
+      "brown"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q08",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "vocabulary",
+    "position": 8,
+    "question_type": "multiple_choice",
+    "prompt": "选出表示“小心”的颜色信息  A. Yellow can say Be careful.  B. Blue can say No.  C. Red can say Go.。",
+    "options": [
+      "Yellow can say Be careful.",
+      "Blue can say No.",
+      "Red can say Go."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q09",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "sentences",
+    "position": 9,
+    "question_type": "fill_blank",
+    "prompt": "—What colour is it?  —______  A. It’s green.  B. They are green.  C. I like green.。",
+    "options": [
+      "It’s green.",
+      "They are green.",
+      "I like green."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q10",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "sentences",
+    "position": 10,
+    "question_type": "fill_blank",
+    "prompt": "—What colours do you like?  —______  A. I like red and pink.  B. It’s red.  C. They are bears.。",
+    "options": [
+      "I like red and pink.",
+      "It’s red.",
+      "They are bears."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q11",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "sentences",
+    "position": 11,
+    "question_type": "fill_blank",
+    "prompt": "Red and blue make ______.  A. purple  B. green  C. white。",
+    "options": [
+      "purple",
+      "green",
+      "white"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q12",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "sentences",
+    "position": 12,
+    "question_type": "fill_blank",
+    "prompt": "Blue and yellow make ______.  A. green  B. orange  C. black。",
+    "options": [
+      "green",
+      "orange",
+      "black"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q13",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "sentences",
+    "position": 13,
+    "question_type": "fill_blank",
+    "prompt": "根据短文提示选择：Green can say ______.  A. Go!  B. No!  C. Be careful!。",
+    "options": [
+      "Go!",
+      "No!",
+      "Be careful!"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q14",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "reading",
+    "position": 14,
+    "question_type": "true_false",
+    "prompt": "阅读短文并判断正误。At the park, the grass is green and the flowers are pink. A red sign tells us to stop. A green light tells us to go. A yellow sign tells us to be careful.  (1) The grass is green. (2) Red says Go. (3) Yellow tells us to be careful.。",
+    "options": null,
+    "answer": [
+      "T",
+      "F",
+      "T"
+    ],
+    "answer_text": "(1) T  (2) F  (3) T",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q15",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "reading",
+    "position": 15,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What colour are the flowers?",
+    "options": null,
+    "answer": "They are pink.",
+    "answer_text": "They are pink.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q16",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "reading",
+    "position": 16,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What does a green light tell us?",
+    "options": null,
+    "answer": "It tells us to go.",
+    "answer_text": "It tells us to go.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q17",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "listening_and_speaking",
+    "position": 17,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker sees a ______ bear.  A. brown  B. blue  C. pink。",
+    "options": [
+      "brown",
+      "blue",
+      "pink"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I see a brown bear, a blue sea and a purple flower. I like yellow and red. Colours are beautiful and useful.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q18",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "listening_and_speaking",
+    "position": 18,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker likes ______.  A. yellow and red  B. black and green  C. purple and brown。",
+    "options": [
+      "yellow and red",
+      "black and green",
+      "purple and brown"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I see a brown bear, a blue sea and a purple flower. I like yellow and red. Colours are beautiful and useful.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q19",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "listening_and_speaking",
+    "position": 19,
+    "question_type": "speaking",
+    "prompt": "口语任务：选择身边的 3 种物品，用 What colour is it? 和 It’s … 进行问答。",
+    "options": null,
+    "answer": "参考：What colour is it? It’s blue.",
+    "answer_text": "参考：What colour is it? It’s blue.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u5-q20",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 5,
+    "unit_title": "The colourful world",
+    "section": "listening_and_speaking",
+    "position": 20,
+    "question_type": "writing",
+    "prompt": "写一写：用 What colour is it? 和 It’s... 写一组问答。",
+    "options": null,
+    "answer": "参考：What colour is it? It’s blue.",
+    "answer_text": "参考：What colour is it? It’s blue.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-5"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q01",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "letters_and_sounds",
+    "position": 1,
+    "question_type": "fill_blank",
+    "prompt": "把字母按顺序补全  V  __  X  __  Z。",
+    "options": null,
+    "answer": [
+      "W",
+      "Y"
+    ],
+    "answer_text": "W，Y",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q02",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "letters_and_sounds",
+    "position": 2,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 van 相同的一项  A. vet  B. six  C. yellow。",
+    "options": [
+      "vet",
+      "six",
+      "yellow"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q03",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "letters_and_sounds",
+    "position": 3,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 yellow 相同的一项  A. yo-yo  B. box  C. quiz。",
+    "options": [
+      "yo-yo",
+      "box",
+      "quiz"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q04",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "letters_and_sounds",
+    "position": 4,
+    "question_type": "multiple_choice",
+    "prompt": "选出单词末尾音与 box 相同的一项  A. six  B. van  C. vet。",
+    "options": [
+      "six",
+      "van",
+      "vet"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "letters_and_sounds",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q05",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "vocabulary",
+    "position": 5,
+    "question_type": "multiple_choice",
+    "prompt": "数字 7 的英语是  A. six  B. seven  C. eight。",
+    "options": [
+      "six",
+      "seven",
+      "eight"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q06",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "vocabulary",
+    "position": 6,
+    "question_type": "multiple_choice",
+    "prompt": "数字 9 的英语是  A. nine  B. ten  C. five。",
+    "options": [
+      "nine",
+      "ten",
+      "five"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q07",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "vocabulary",
+    "position": 7,
+    "question_type": "multiple_choice",
+    "prompt": "“几岁”用英语怎么问  A. How old are you?  B. How many are you?  C. What colour are you?。",
+    "options": [
+      "How old are you?",
+      "How many are you?",
+      "What colour are you?"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q08",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "vocabulary",
+    "position": 8,
+    "question_type": "multiple_choice",
+    "prompt": "整点 7 点可以说  A. It’s seven o’clock.  B. It’s seven years.  C. Seven yuan, please.。",
+    "options": [
+      "It’s seven o’clock.",
+      "It’s seven years.",
+      "Seven yuan, please."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 1,
+    "tags": [
+      "pep-appendix",
+      "vocabulary",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q09",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "sentences",
+    "position": 9,
+    "question_type": "fill_blank",
+    "prompt": "—How old are you?  —______  A. I’m eight years old.  B. I have eight.  C. It’s eight o’clock.。",
+    "options": [
+      "I’m eight years old.",
+      "I have eight.",
+      "It’s eight o’clock."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q10",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "sentences",
+    "position": 10,
+    "question_type": "fill_blank",
+    "prompt": "—How many apples?  —______  A. Three.  B. I’m three.  C. It’s red.。",
+    "options": [
+      "Three.",
+      "I’m three.",
+      "It’s red."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q11",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "sentences",
+    "position": 11,
+    "question_type": "multiple_choice",
+    "prompt": "购物时说“十元，谢谢”可以说  A. That’s ten yuan, please.  B. Ten years old, please.  C. Ten apples, please.。",
+    "options": [
+      "That’s ten yuan, please.",
+      "Ten years old, please.",
+      "Ten apples, please."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q12",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "sentences",
+    "position": 12,
+    "question_type": "multiple_choice",
+    "prompt": "别人递给你东西时，你可以说  A. Here you are.  B. What colour is it?  C. How old are you?。",
+    "options": [
+      "Here you are.",
+      "What colour is it?",
+      "How old are you?"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q13",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "sentences",
+    "position": 13,
+    "question_type": "multiple_choice",
+    "prompt": "生日聚会邀请中，最合适的表达是  A. Please come to my birthday party.  B. Please water my tree.  C. Please go to the zoo.。",
+    "options": [
+      "Please come to my birthday party.",
+      "Please water my tree.",
+      "Please go to the zoo."
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "sentences",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q14",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "reading",
+    "position": 14,
+    "question_type": "true_false",
+    "prompt": "阅读短文并判断正误。It is Lili’s birthday. She is seven years old. At seven o’clock, her friends come. There are one cake, two apples and three bananas.  (1) Lili is seven. (2) Her friends come at eight o’clock. (3) There are three bananas.。",
+    "options": null,
+    "answer": [
+      "T",
+      "F",
+      "T"
+    ],
+    "answer_text": "(1) T  (2) F  (3) T",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q15",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "reading",
+    "position": 15,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：How many apples are there?",
+    "options": null,
+    "answer": "There are two apples.",
+    "answer_text": "There are two apples.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q16",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "reading",
+    "position": 16,
+    "question_type": "short_answer",
+    "prompt": "根据短文回答：What is the event?",
+    "options": null,
+    "answer": "It is Lili’s birthday.",
+    "answer_text": "It is Lili’s birthday.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "reading",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q17",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "listening_and_speaking",
+    "position": 17,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker is ______ years old.  A. six  B. four  C. ten。",
+    "options": [
+      "six",
+      "four",
+      "ten"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I am six years old. I have four pencils. I see eight birds in the tree. It is five o’clock now.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q18",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "listening_and_speaking",
+    "position": 18,
+    "question_type": "listening",
+    "prompt": "听老师或家长朗读后选择：The speaker sees ______ birds.  A. eight  B. nine  C. two。",
+    "options": [
+      "eight",
+      "nine",
+      "two"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "听力脚本：I am six years old. I have four pencils. I see eight birds in the tree. It is five o’clock now.",
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q19",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "listening_and_speaking",
+    "position": 19,
+    "question_type": "speaking",
+    "prompt": "口语任务：制作一个简单生日邀请卡，至少说出姓名、年龄和聚会时间中的两项。",
+    "options": null,
+    "answer": "参考：I’m six years old. Please come to my birthday party.",
+    "answer_text": "参考：I’m six years old. Please come to my birthday party.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-u6-q20",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 6,
+    "unit_title": "Useful numbers",
+    "section": "listening_and_speaking",
+    "position": 20,
+    "question_type": "writing",
+    "prompt": "写一写：用英语说出年龄并邀请朋友参加生日聚会。",
+    "options": null,
+    "answer": "参考：I’m six years old. Please come to my birthday party.",
+    "answer_text": "参考：I’m six years old. Please come to my birthday party.",
+    "audio_script": null,
+    "difficulty_tier": 2,
+    "tags": [
+      "pep-appendix",
+      "listening_and_speaking",
+      "unit-6"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q01",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 1,
+    "question_type": "fill_blank",
+    "prompt": "字母  A, C, E, __, I。",
+    "options": null,
+    "answer": "G",
+    "answer_text": "G",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q02",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 2,
+    "question_type": "fill_blank",
+    "prompt": "字母  M, N, __, P。",
+    "options": null,
+    "answer": "O",
+    "answer_text": "O",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q03",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 3,
+    "question_type": "multiple_choice",
+    "prompt": "选出首字母与 rabbit 相同的单词  A. red  B. dog  C. apple。",
+    "options": [
+      "red",
+      "dog",
+      "apple"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q04",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 4,
+    "question_type": "multiple_choice",
+    "prompt": "选出单词末尾音与 box 相同的单词  A. six  B. vet  C. yellow。",
+    "options": [
+      "six",
+      "vet",
+      "yellow"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q05",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 5,
+    "question_type": "fill_blank",
+    "prompt": "把单词按类别归类：grandma, panda, grapes, blue。Family member: ______；Animal: ______；Fruit: ______；Colour: ______。",
+    "options": null,
+    "answer": "grandma；panda；grapes；blue",
+    "answer_text": "grandma；panda；grapes；blue",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q06",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 6,
+    "question_type": "multiple_choice",
+    "prompt": "“帮助”用英语怎么说  A. help  B. share  C. have。",
+    "options": [
+      "help",
+      "share",
+      "have"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q07",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 7,
+    "question_type": "multiple_choice",
+    "prompt": "“表兄弟姐妹”用英语怎么说  A. cousin  B. uncle  C. brother。",
+    "options": [
+      "cousin",
+      "uncle",
+      "brother"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q08",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 8,
+    "question_type": "fill_blank",
+    "prompt": "植物需要 air, ______ and sun。",
+    "options": null,
+    "answer": "water",
+    "answer_text": "water",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q09",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 9,
+    "question_type": "fill_blank",
+    "prompt": "Red and blue make ______。",
+    "options": null,
+    "answer": "purple",
+    "answer_text": "purple",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q10",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 10,
+    "question_type": "fill_blank",
+    "prompt": "数字 10 的英语是 ______。",
+    "options": null,
+    "answer": "ten",
+    "answer_text": "ten",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q11",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 11,
+    "question_type": "fill_blank",
+    "prompt": "—Nice to meet you.  —______。",
+    "options": null,
+    "answer": "Nice to meet you too.",
+    "answer_text": "Nice to meet you too.",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q12",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 12,
+    "question_type": "fill_blank",
+    "prompt": "—Is that your sister?  —No, ______ my cousin。",
+    "options": null,
+    "answer": "it’s",
+    "answer_text": "it’s",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q13",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 13,
+    "question_type": "fill_blank",
+    "prompt": "—Do you have a pet?  —Yes, ______。",
+    "options": null,
+    "answer": "I do",
+    "answer_text": "I do",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q14",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 14,
+    "question_type": "fill_blank",
+    "prompt": "—What colour is it?  —______ green。",
+    "options": null,
+    "answer": "It’s",
+    "answer_text": "It’s",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q15",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 15,
+    "question_type": "fill_blank",
+    "prompt": "—How old are you?  —I’m ______ years old。",
+    "options": null,
+    "answer": "答案可为 five / six / seven / eight 等合理年龄",
+    "answer_text": "答案可为 five / six / seven / eight 等合理年龄",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q16",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 16,
+    "question_type": "fill_blank",
+    "prompt": "根据情境补全：We can ______ the flowers.  A. water  B. eat  C. hear。",
+    "options": [
+      "water",
+      "eat",
+      "hear"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q17",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 17,
+    "question_type": "fill_blank",
+    "prompt": "根据情境补全：This is ______ grandma.  A. my  B. I  C. me。",
+    "options": [
+      "my",
+      "I",
+      "me"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q18",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 18,
+    "question_type": "fill_blank",
+    "prompt": "根据情境补全：I ______ cats.  A. like  B. likes  C. liking。",
+    "options": [
+      "like",
+      "likes",
+      "liking"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q19",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 19,
+    "question_type": "fill_blank",
+    "prompt": "根据情境补全：How ______ apples?  A. many  B. old  C. colour。",
+    "options": [
+      "many",
+      "old",
+      "colour"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q20",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 20,
+    "question_type": "fill_blank",
+    "prompt": "根据情境补全：Please come to my birthday ______.  A. party  B. garden  C. zoo。",
+    "options": [
+      "party",
+      "garden",
+      "zoo"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q21",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 21,
+    "question_type": "short_answer",
+    "prompt": "阅读：Mina has a small family. She lives with her mum and brother. She has a pet cat. The cat is black and cute. Mina likes her family and her cat. 判断：Mina has a big family. / The cat is cute. / Mina likes her cat。",
+    "options": null,
+    "answer": "F；T；T",
+    "answer_text": "F；T；T",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q22",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 22,
+    "question_type": "short_answer",
+    "prompt": "根据上文回答：Who does Mina live with?",
+    "options": null,
+    "answer": "Her mum and brother.",
+    "answer_text": "Her mum and brother.",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q23",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 23,
+    "question_type": "short_answer",
+    "prompt": "根据上文回答：What colour is the cat?",
+    "options": null,
+    "answer": "It is black.",
+    "answer_text": "It is black.",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q24",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 24,
+    "question_type": "short_answer",
+    "prompt": "根据上文回答：What pet does Mina have?",
+    "options": null,
+    "answer": "She has a cat.",
+    "answer_text": "She has a cat.",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q25",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 25,
+    "question_type": "short_answer",
+    "prompt": "根据上文给短文取一个合适的小标题。",
+    "options": null,
+    "answer": "参考：Mina and her family / Mina’s cat",
+    "answer_text": "参考：Mina and her family / Mina’s cat",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q26",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 26,
+    "question_type": "listening",
+    "prompt": "听力：听朗读后选择。The child has a ______ family.  A. big  B. small  C. new。",
+    "options": [
+      "big",
+      "small",
+      "new"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "This is Ben. He has a big family. He likes apples. He has a pet rabbit. The rabbit can hop. Ben is seven years old. His birthday party is at seven o’clock.",
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q27",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 27,
+    "question_type": "listening",
+    "prompt": "听力：听朗读后选择。The child likes ______.  A. apples  B. purple  C. lions。",
+    "options": [
+      "apples",
+      "purple",
+      "lions"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "This is Ben. He has a big family. He likes apples. He has a pet rabbit. The rabbit can hop. Ben is seven years old. His birthday party is at seven o’clock.",
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q28",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 28,
+    "question_type": "listening",
+    "prompt": "听力：听朗读后选择。The child’s pet can ______.  A. hop  B. fly  C. read。",
+    "options": [
+      "hop",
+      "fly",
+      "read"
+    ],
+    "answer": "A",
+    "answer_text": "A",
+    "audio_script": "This is Ben. He has a big family. He likes apples. He has a pet rabbit. The rabbit can hop. Ben is seven years old. His birthday party is at seven o’clock.",
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q29",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 29,
+    "question_type": "listening",
+    "prompt": "听力：听朗读后选择。The birthday party is at ______ o’clock.  A. six  B. seven  C. ten。",
+    "options": [
+      "six",
+      "seven",
+      "ten"
+    ],
+    "answer": "B",
+    "answer_text": "B",
+    "audio_script": "This is Ben. He has a big family. He likes apples. He has a pet rabbit. The rabbit can hop. Ben is seven years old. His birthday party is at seven o’clock.",
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  },
+  {
+    "id": "pep-grade3-first-term-2024-revision-q30",
+    "bank_id": "pep-grade3-first-term-2024",
+    "unit_no": 0,
+    "unit_title": "Being a good guest",
+    "section": "final_review",
+    "position": 30,
+    "question_type": "speaking",
+    "prompt": "综合口语：完成一段 5 句左右的小对话，至少包含一次问候、一次家庭或动物介绍、一次颜色或数字表达。",
+    "options": null,
+    "answer": "参考：Hi! My name is Amy. Nice to meet you. This is my brother. He has a cute cat. It is black and he is six years old.",
+    "answer_text": "参考：Hi! My name is Amy. Nice to meet you. This is my brother. He has a cute cat. It is black and he is six years old.",
+    "audio_script": null,
+    "difficulty_tier": 3,
+    "tags": [
+      "pep-appendix",
+      "final_review",
+      "revision"
+    ]
+  }
+]

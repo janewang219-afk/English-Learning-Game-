@@ -12,6 +12,7 @@ import jwt, { type JwtPayload } from 'jsonwebtoken';
 export type AuthRole = 'parent' | 'child';
 
 export interface PlayLearnJwtPayload extends JwtPayload {
+  battleGuest?: boolean;
   sub: string;          // parentAccountId 或 childProfileId
   role: AuthRole;
   type: 'access' | 'refresh';

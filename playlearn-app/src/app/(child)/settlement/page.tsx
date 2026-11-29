@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useMemo, useRef } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { getLevel } from '@/lib/demo-data';
+import { DEMO_LEVELS, getLevel } from '@/lib/demo-data';
 import { usePlayLearnStore } from '@/components/shared/PlayLearnStore';
 import { ChildScreen } from '@/components/shared/AppShell';
 import Icon from '@/components/shared/Icon';
@@ -20,8 +20,8 @@ export default function SettlementPage() {
 
   const generatedResult = useMemo<LevelResult>(() => {
     const attempted = activeSession?.itemsAnswered ?? 0;
-    const answered = Math.max(itemCount, attempted, 1);
-    const correct = Math.min(answered, (activeSession?.itemsCorrect ?? 0) + Math.max(0, itemCount - attempted));
+    const answered = Math.max(attempted, 1);
+    const correct = Math.min(answered, activeSession?.itemsCorrect ?? 0);
     const wrong = activeSession?.wrongCount ?? Math.max(0, answered - correct);
     const accuracy = correct / answered;
     const stars = accuracy >= 0.9 ? 3 : accuracy >= 0.7 ? 2 : 1;
@@ -31,7 +31,7 @@ export default function SettlementPage() {
       itemsAnswered: answered,
       itemsCorrect: correct,
       wrongCount: wrong,
-      stars,
+      stars: accuracy >= level.passingThreshold ? stars : 0,
       pointsEarned: stars === 3 ? 120 : stars === 2 ? 80 : 50,
       badgesEarned: stars === 3 ? ['winner'] : [],
       accuracy,
@@ -59,18 +59,18 @@ export default function SettlementPage() {
       </section>
 
       <section className="page-section stat-grid">
-        <div className="card stat-card"><p className="stat-value">{result.itemsAnswered}</p><p className="stat-label">学习单词</p></div>
+        <div className="card stat-card"><p className="stat-value">{result.itemsAnswered}</p><p className="stat-label">练习题目</p></div>
         <div className="card stat-card"><p className="stat-value success">{result.wrongCount}</p><p className="stat-label">错误次数</p></div>
         <div className="card stat-card"><p className="stat-value primary">{result.badgesEarned.length || 1}</p><p className="stat-label">获得徽章</p></div>
       </section>
 
       <section className="page-section weak-alert" style={{ color: 'var(--play-success)', background: 'var(--play-success-bg)' }}>
         <Icon name="lightbulb" size={20} />
-        <div><strong>弱项提示</strong><p>发音很棒，继续加油！</p></div>
+        <div><strong>弱项提示</strong><p>看看答错的题，准备好了再继续。</p></div>
       </section>
 
       <section className="result-actions">
-        <Link href={`/level/${encodeURIComponent(level.order < 5 ? `animals-${level.order + 1}` : level.id)}`} className="button button-block" data-dom-id="cta-level-view">下一关</Link>
+        <Link href={`/level/${encodeURIComponent(result.accuracy >= level.passingThreshold ? (DEMO_LEVELS[DEMO_LEVELS.findIndex(l => l.id === level.id) + 1]?.id ?? level.id) : level.id)}`} className="button button-block" data-dom-id="cta-level-view">下一关</Link>
         <Link href="/theme-map" className="button button-secondary button-block" data-dom-id="cta-theme-map">返回地图</Link>
       </section>
     </ChildScreen>

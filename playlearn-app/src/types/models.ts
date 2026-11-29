@@ -145,6 +145,69 @@ export type GameSessionStatus =
   | 'time_locked'
   | 'manual_locked';
 
+export type BattleStatus = 'waiting' | 'active' | 'completed' | 'cancelled';
+
+export interface BattleOption {
+  id: string;
+  label: string;
+  imageUrl: string;
+  audioUrl: string;
+}
+
+/** 当前回合公开题面，不包含正确选项。 */
+export interface BattleQuestion {
+  roundNo: number;
+  prompt: string;
+  options: BattleOption[];
+}
+
+export interface BattlePlayerView {
+  participantId: string;
+  childProfileId: string;
+  slot: number;
+  nickname: string;
+  avatar: string;
+  ready: boolean;
+  hasSubmitted: boolean;
+  score: number;
+  left: boolean;
+}
+
+export interface BattleRoundResult {
+  roundNo: number;
+  correctOptionId: string;
+  answers: Array<{
+    participantId: string;
+    optionId: string | null;
+    isCorrect: boolean;
+    points: number;
+  }>;
+}
+
+export interface BattleResult {
+  winnerParticipantId: string | null;
+  winnerChildProfileId: string | null;
+  scores: Array<Pick<BattlePlayerView, 'participantId' | 'childProfileId' | 'nickname' | 'avatar' | 'score'>>;
+  rounds: BattleRoundResult[];
+}
+
+export interface BattleView {
+  id: string;
+  levelId: string;
+  status: BattleStatus;
+  totalRounds: number;
+  currentRound: number;
+  roundDurationSec: number;
+  currentRoundStartedAt: string | null;
+  currentRoundDeadlineAt: string | null;
+  startedAt: string | null;
+  endedAt: string | null;
+  players: BattlePlayerView[];
+  currentQuestion: BattleQuestion | null;
+  lastRoundResult: BattleRoundResult | null;
+  result: BattleResult | null;
+}
+
 export interface GameSession {
   id: string;
   childProfileId: string;

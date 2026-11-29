@@ -49,6 +49,13 @@ enum FeedbackStatus {
   resolved
 }
 
+enum BattleStatus {
+  waiting
+  active
+  completed
+  cancelled
+}
+
 // ========== 1. 家长主账号 ==========
 model ParentAccount {
   id           String   @id @default(uuid()) @db.Uuid
@@ -93,11 +100,12 @@ model ChildProfile {
   createdAt        DateTime      @default(now())
   updatedAt        DateTime      @updatedAt
 
-  masteryRecords   MasteryRecord[]
-  gameSessions     GameSession[]
-  badges           ChildBadge[]
-  leaderboardEntry LeaderboardEntry[]
-  feedbacks        ContentFeedback[]
+  masteryRecords     MasteryRecord[]
+  gameSessions       GameSession[]
+  badges             ChildBadge[]
+  leaderboardEntry   LeaderboardEntry[]
+  feedbacks          ContentFeedback[]
+  battleParticipants BattleParticipant[]
 
   @@index([parentAccountId])
   @@map("child_profiles")
@@ -133,6 +141,7 @@ model Level {
 
   learningItems LevelLearningItem[]
   sessions      GameSession[]
+  battles       BattleMatch[]
 
   @@unique([themeId, order])
   @@index([themeId, order])
@@ -214,6 +223,92 @@ model GameSession {
 
   @@index([childProfileId, startedAt])
   @@map("game_sessions")
+}
+
+// ========== 8. 双人真人对战 ==========
+// 对战状态、题目快照和答案全部由后端保存。前端只能看到 BattleRound.options，
+// correctOptionId 永远只在服务端使用，直到回合结束后才进入结算 DTO。
+model BattleMatch {
+  id                     String       @id @default(uuid()) @db.Uuid
+  levelId                String
+  level                  Level        @relation(fields: [levelId], references: [id])
+  status                 BattleStatus @default(waiting)
+  totalRounds            Int          @default(10)
+  currentRound           Int          @default(0)
+  roundDurationSec       Int          @default(20)
+  currentRoundStartedAt  DateTime?
+  currentRoundDeadlineAt DateTime?
+  startedAt              DateTime?
+  endedAt                DateTime?
+  winnerParticipantId    String?      @db.Uuid
+  createdAt              DateTime     @default(now())
+  updatedAt              DateTime     @updatedAt
+
+  participants BattleParticipant[]
+  rounds       BattleRound[]
+
+  @@index([status, createdAt])
+  @@index([levelId, status])
+  @@map("battle_matches")
+}
+
+model BattleParticipant {
+  id             String       @id @default(uuid()) @db.Uuid
+  battleId       String       @db.Uuid
+  battle         BattleMatch  @relation(fields: [battleId], references: [id], onDelete: Cascade)
+  childProfileId String       @db.Uuid
+  childProfile   ChildProfile @relation(fields: [childProfileId], references: [id], onDelete: Cascade)
+  slot           Int
+  readyAt        DateTime?
+  joinedAt       DateTime     @default(now())
+  leftAt         DateTime?
+  lastSeenAt     DateTime     @default(now())
+  score          Int          @default(0)
+
+  answers BattleAnswer[]
+
+  @@unique([battleId, childProfileId])
+  @@unique([battleId, slot])
+  @@index([childProfileId, joinedAt])
+  @@map("battle_participants")
+}
+
+model BattleRound {
+  id              String      @id @default(uuid()) @db.Uuid
+  battleId        String      @db.Uuid
+  battle          BattleMatch @relation(fields: [battleId], references: [id], onDelete: Cascade)
+  roundNo         Int
+  itemId          String
+  prompt          String
+  // [{ id, label, imageUrl, audioUrl }]. This is the exact order sent to both players.
+  options         Json
+  // Internal only. Never serialize this field while the round is open.
+  correctOptionId String
+  startedAt       DateTime?
+  deadlineAt      DateTime?
+  completedAt     DateTime?
+
+  answers BattleAnswer[]
+
+  @@unique([battleId, roundNo])
+  @@index([battleId, completedAt])
+  @@map("battle_rounds")
+}
+
+model BattleAnswer {
+  id            String            @id @default(uuid()) @db.Uuid
+  roundId       String            @db.Uuid
+  round         BattleRound       @relation(fields: [roundId], references: [id], onDelete: Cascade)
+  participantId String            @db.Uuid
+  participant   BattleParticipant @relation(fields: [participantId], references: [id], onDelete: Cascade)
+  optionId      String
+  isCorrect     Boolean
+  points        Int               @default(0)
+  answeredAt    DateTime          @default(now())
+
+  @@unique([roundId, participantId])
+  @@index([roundId, answeredAt])
+  @@map("battle_answers")
 }
 
 // ========== 8. 成就 / 勋章 ==========

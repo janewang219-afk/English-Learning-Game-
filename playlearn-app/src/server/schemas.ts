@@ -62,6 +62,23 @@ export const sessionSyncSchema = z.object({
   masteryUpdates: z.array(masteryUpdateSchema).max(1000).optional(),
 });
 
+/**
+ * 双人对战请求只允许传递业务真正需要的字段。
+ * 尤其是答题请求不得携带 playerId、isCorrect、score 或 winner 等客户端裁判字段。
+ */
+export const battleCreateSchema = z.object({
+  levelId: id,
+}).strict();
+
+export const battleReadySchema = z.object({
+  ready: z.boolean().default(true),
+}).strict();
+
+export const battleAnswerSchema = z.object({
+  roundNo: z.number().int().min(1).max(10),
+  optionId: id,
+}).strict();
+
 export const childQuerySchema = z.object({
   childProfileId: uuid.optional(),
 });
@@ -106,3 +123,6 @@ export type LoginInput = z.infer<typeof loginSchema>;
 export type ChildCreateInput = z.infer<typeof childCreateSchema>;
 export type SessionCreateInput = z.infer<typeof sessionCreateSchema>;
 export type SessionSyncInput = z.infer<typeof sessionSyncSchema>;
+export type BattleCreateInput = z.infer<typeof battleCreateSchema>;
+export type BattleReadyInput = z.infer<typeof battleReadySchema>;
+export type BattleAnswerInput = z.infer<typeof battleAnswerSchema>;

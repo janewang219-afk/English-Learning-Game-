@@ -16,6 +16,7 @@ export function authenticate(request: Request): AuthContext {
 
   try {
     const payload = verifyAccessToken(token);
+    if (payload.battleGuest) throw new Error('battle-only credential');
     if (payload.type !== 'access' || !payload.sub || !payload.jti) throw new Error('invalid access token');
     return {
       sub: payload.sub,

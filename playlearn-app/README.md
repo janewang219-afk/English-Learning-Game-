@@ -73,8 +73,11 @@ npm run db:down
 | 会话 | `POST/GET /api/sessions`、`GET/PATCH /api/sessions/[id]`、`POST /api/sessions/[id]/lock` |
 | 报告 | `GET /api/reports/weekly`、`/api/reports/weak-points` |
 | 游戏能力 | `POST /api/speech/assess`、`GET /api/leaderboard`、`GET/POST /api/badges`、`POST /api/feedback` |
+| 双人真人对战 | `POST /api/battles`、`POST /api/battles/[id]/join`、`GET /api/battles/[id]`、`POST /api/battles/[id]/ready`、`POST /api/battles/[id]/answers`、`POST /api/battles/[id]/leave` |
 
 认证接口使用 `Authorization: Bearer <access-token>`。儿童不注册或登录，家长通过 `/api/children/[id]/activate` 获取短期儿童 token。refresh token 的撤销状态使用 Redis `jti` key 保存。
+
+双人真人对战由 PostgreSQL 中的 `BattleMatch`、`BattleParticipant`、`BattleRound` 和 `BattleAnswer` 共同保存。创建者和加入者都调用 `ready` 后，后端在一个事务内生成固定的十回合题目与选项顺序并开局；答题请求只允许提交 `roundNo` 和 `optionId`，身份从儿童 access token 获取。每回合默认 20 秒，可用 `BATTLE_ROUND_TIME_LIMIT_SEC` 配置（5–300 秒）。
 
 离线同步请求应携带 `Idempotency-Key`，请求体中的 `clientSyncId` 与它保持一致。语音请求使用 `multipart/form-data`，字段名为 `audioBlob`；本地默认 `SPEECH_PROVIDER=mock`，不会上传录音。
 

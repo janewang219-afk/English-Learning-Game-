@@ -1,7 +1,7 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
-import { DEMO_LEVELS, getLevelItems, getTheme } from '@/lib/demo-data';
+import { DEMO_LEVELS, getTheme } from '@/lib/demo-data';
 import { usePlayLearnStore } from '@/components/shared/PlayLearnStore';
 import { ChildScreen } from '@/components/shared/AppShell';
 import Icon from '@/components/shared/Icon';
@@ -12,8 +12,8 @@ export default function LevelViewPage({ params }: { params: { levelId: string } 
   const level = DEMO_LEVELS.find((entry) => entry.id === params.levelId);
   const currentLevel = DEMO_LEVELS.find((entry) => entry.id === currentProfile.currentLevelId);
   const theme = level ? getTheme(level.themeId) : null;
-  const items = level ? getLevelItems(level) : [];
-  const isUnlocked = Boolean(level && theme?.status === 'active' && currentLevel && level.order <= currentLevel.order);
+  const items = level?.learningItemIds ?? [];
+  const isUnlocked = Boolean(level && theme?.status === 'active' && currentLevel && DEMO_LEVELS.indexOf(level) <= DEMO_LEVELS.indexOf(currentLevel));
 
   if (!level || !theme) {
     return (
@@ -52,20 +52,14 @@ export default function LevelViewPage({ params }: { params: { levelId: string } 
         <p>{level.description}</p>
         <div className="level-meta">
           <span><Icon name="clock" size={16} />约 {level.durationMin} 分钟</span>
-          <span><Icon name="target" size={16} />{items.length} 个单词</span>
+          <span><Icon name="target" size={16} />{items.length} 道小练习</span>
         </div>
       </section>
 
       <section className="page-section-lg">
         <h2 className="section-title">本关学习目标</h2>
         <div className="goal-grid">
-          {items.map((item) => (
-            <div key={item.id} className="card goal-card">
-              <span className="goal-emoji" aria-hidden="true">{item.emoji}</span>
-              <strong>{item.word}</strong>
-              <small>{item.phonetic}</small>
-            </div>
-          ))}
+          <div className="card goal-card"><span className="goal-emoji">{level.emoji}</span><strong>{level.description}</strong><small>7–11 岁 · 中文提示 · 一次 5 题</small></div>
         </div>
       </section>
 

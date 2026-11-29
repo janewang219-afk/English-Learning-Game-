@@ -38,6 +38,11 @@ export interface SessionSyncResponse {
   duplicate: boolean;
 }
 
+export interface BattleAnswerRequest {
+  roundNo: number;
+  optionId: string;
+}
+
 export interface HealthResponse {
   status: 'ok' | 'degraded';
   services: {

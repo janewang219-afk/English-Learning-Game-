@@ -38,7 +38,7 @@ function createDefaultState(): PersistedState {
     pointsByChild: Object.fromEntries(DEMO_PROFILES.map((profile) => [profile.id, profile.totalPoints])),
     completedByChild: Object.fromEntries(DEMO_PROFILES.map((profile) => [profile.id, profile.completedLevels])),
     settings: DEFAULT_PARENT_SETTINGS,
-    starsByLevel: { 'animals-1': 3, 'animals-2': 3, 'animals-3': 2 },
+    starsByLevel: {},
     activeSession: null,
     lastResult: null,
     feedbacks: [],
@@ -125,7 +125,8 @@ export function PlayLearnProvider({ children }: { children: ReactNode }) {
   const profiles = useMemo(() => DEMO_PROFILES.map((profile) => ({
     ...profile,
     totalPoints: state.pointsByChild[profile.id] ?? profile.totalPoints,
-    completedLevels: state.completedByChild[profile.id] ?? profile.completedLevels,
+    completedLevels: DEMO_LEVELS.filter(level => (state.starsByLevel[level.id] ?? 0) > 0).length,
+    currentLevelId: (DEMO_LEVELS.find(level => !(state.starsByLevel[level.id] > 0)) ?? DEMO_LEVELS[DEMO_LEVELS.length - 1]).id,
   })), [state.completedByChild, state.pointsByChild]);
 
   const currentProfile = profiles.find((profile) => profile.id === state.currentChildId) ?? profiles[0];

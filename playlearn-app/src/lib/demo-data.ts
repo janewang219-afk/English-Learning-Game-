@@ -1,3 +1,4 @@
+import textbookQuestions from '../../content/pep_grade3_first_term_question_bank.json';
 import type { GameType } from '@/types';
 
 export interface DemoLearningItem {
@@ -106,23 +107,28 @@ export const DEMO_ITEMS: DemoLearningItem[] = [
   { id: 'sofa', type: 'vocabulary', word: 'sofa', phonetic: '/ˈsoʊfə/', emoji: '🛋️', audioUrl: '', imageUrl: '', phonicsBreakdown: ['s', 'o', 'f', 'a'], distractors: ['lamp', 'window'], themeId: 'animals' },
 ];
 
-export const DEMO_LEVELS: DemoLevel[] = [
-  { id: 'animals-1', themeId: 'animals', order: 1, title: '认识动物朋友', emoji: '🐶', description: '认识最常见的小动物', durationMin: 4, gameType: 'listen_pick', gameTypes: ['listen_pick'], learningItemIds: ['dog', 'cat'], passingThreshold: 0.6, difficultyTier: 1 },
-  { id: 'animals-2', themeId: 'animals', order: 2, title: '动物的声音', emoji: '🐱', description: '听声音，找到正确的动物', durationMin: 4, gameType: 'listen_pick', gameTypes: ['listen_pick'], learningItemIds: ['cat', 'dog', 'bird'], passingThreshold: 0.6, difficultyTier: 1 },
-  { id: 'animals-3', themeId: 'animals', order: 3, title: '认识小动物', emoji: '🐱', description: '听声音、选图片、拼写单词、跟读发音', durationMin: 5, gameType: 'listen_pick', gameTypes: ['listen_pick', 'drag_spell', 'read_aloud', 'follow_instruction'], learningItemIds: ['dog', 'cat', 'rabbit', 'bird', 'fish', 'mouse'], passingThreshold: 0.6, difficultyTier: 1 },
-  { id: 'animals-4', themeId: 'animals', order: 4, title: '动物小侦探', emoji: '🐰', description: '挑战更多动物词汇', durationMin: 5, gameType: 'drag_spell', gameTypes: ['drag_spell'], learningItemIds: ['rabbit', 'fish', 'mouse'], passingThreshold: 0.6, difficultyTier: 2 },
-  { id: 'animals-5', themeId: 'animals', order: 5, title: '动物王国大冒险', emoji: '🦁', description: '完成动物王国挑战', durationMin: 6, gameType: 'read_aloud', gameTypes: ['read_aloud'], learningItemIds: ['dog', 'cat', 'rabbit', 'bird'], passingThreshold: 0.6, difficultyTier: 2 },
-];
-
-export const DEMO_THEMES: DemoTheme[] = [
-  { id: 'animals', name: '动物王国', nameEn: 'Animal Kingdom', icon: '🐱', status: 'active', unlockHint: '已解锁 · 第 3 关进行中', levelIds: ['animals-1', 'animals-2', 'animals-3', 'animals-4', 'animals-5'] },
-  { id: 'colors', name: '缤纷颜色', nameEn: 'Color World', icon: '🎨', status: 'locked', unlockHint: '下一主题 · 解锁需 5 星', levelIds: [] },
-  { id: 'food', name: '美味食物', nameEn: 'Yummy Food', icon: '🍎', status: 'locked', unlockHint: '未解锁', levelIds: [] },
-];
+const unitNames = ['期末复习 · 做个好客人', '交朋友', '不同的家庭', '奇妙的动物', '身边的植物', '多彩的世界', '实用的数字'];
+const unitIcons = ['🎉', '👋', '🏠', '🐱', '🌱', '🎨', '🔢'];
+export const DEMO_LEVELS: DemoLevel[] = [1, 2, 3, 4, 5, 6, 0].flatMap((unit) => {
+  const questions = textbookQuestions.filter(q => q.unit_no === unit);
+  return Array.from({ length: Math.ceil(questions.length / 5) }, (_, index) => ({
+    id: `unit-${unit}-practice-${index + 1}`, themeId: `unit-${unit}`, order: index + 1,
+    title: `${unitNames[unit]} · 练习 ${index + 1}`, emoji: unitIcons[unit],
+    description: unit === 0 ? '复习学过的英语，一次只练 5 题。' : ['字母和单词小热身', '认识单词，试试短句', '读一读，理解小故事', '听一听，说一说'][index],
+    durationMin: 4, gameType: 'listen_pick' as GameType, gameTypes: ['listen_pick' as GameType],
+    learningItemIds: questions.slice(index * 5, index * 5 + 5).map(q => q.id),
+    passingThreshold: 0.6, difficultyTier: index < 2 ? 1 : 2,
+  }));
+});
+export const DEMO_THEMES: DemoTheme[] = [1, 2, 3, 4, 5, 6, 0].map(unit => ({
+  id: `unit-${unit}`, name: unitNames[unit], nameEn: textbookQuestions.find(q => q.unit_no === unit)!.unit_title,
+  icon: unitIcons[unit], status: 'active', unlockHint: '每次 5 题 · 约 4 分钟',
+  levelIds: DEMO_LEVELS.filter(level => level.themeId === `unit-${unit}`).map(level => level.id),
+}));
 
 export const DEMO_PROFILES: DemoProfile[] = [
-  { id: 'star', nickname: '小星星', age: 8, avatar: '⭐', totalPoints: 1250, streakDays: 5, completedLevels: 26, masteryRate: 82, weeklyMinutes: 110, badgeCount: 12, currentLevelId: 'animals-3' },
-  { id: 'ming', nickname: '小明', age: 8, avatar: '👦', totalPoints: 980, streakDays: 3, completedLevels: 18, masteryRate: 71, weeklyMinutes: 76, badgeCount: 8, currentLevelId: 'animals-2' },
+  { id: 'star', nickname: '小星星', age: 8, avatar: '⭐', totalPoints: 1250, streakDays: 5, completedLevels: 26, masteryRate: 82, weeklyMinutes: 110, badgeCount: 12, currentLevelId: 'unit-1-practice-1' },
+  { id: 'ming', nickname: '小明', age: 8, avatar: '👦', totalPoints: 980, streakDays: 3, completedLevels: 18, masteryRate: 71, weeklyMinutes: 76, badgeCount: 8, currentLevelId: 'unit-1-practice-1' },
 ];
 
 export const DEMO_BADGES: DemoBadge[] = [
