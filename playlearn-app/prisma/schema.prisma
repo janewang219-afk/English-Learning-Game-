@@ -229,6 +229,7 @@ model GameSession {
 // 对战状态、题目快照和答案全部由后端保存。前端只能看到 BattleRound.options，
 // correctOptionId 永远只在服务端使用，直到回合结束后才进入结算 DTO。
 model BattleMatch {
+  roomCode String? @unique
   id                     String       @id @default(uuid()) @db.Uuid
   levelId                String
   level                  Level        @relation(fields: [levelId], references: [id])

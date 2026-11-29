@@ -44,14 +44,14 @@ export default function BattleLobby() {
         <span className="battle-hero-icon" aria-hidden="true">⚔️</span>
         <p className="eyebrow">REAL PLAYER BATTLE</p>
         <h1>双人真人对战</h1>
-        <p>无需登录，直接创建或加入房间。两位小伙伴都准备好后，开始 10 回合同步挑战。</p>
+        <p>无需登录，直接创建或加入房间。双方准备后，任意一方点击开始，挑战 10 道练习题。</p>
       </section>
 
       <section className="battle-lobby-grid page-section-lg">
         <article className="card card-padding battle-lobby-card">
           <span className="battle-step">01</span>
           <h2>创建新对局</h2>
-          <p>创建后把房间 ID 发给另一位玩家。</p>
+          <p>创建后把四位房间码发给另一位玩家。</p>
           <button type="button" className="button button-block" disabled={busy} onClick={() => void start()}>
             {busy ? '创建中…' : '创建对局'}
           </button>
@@ -59,15 +59,18 @@ export default function BattleLobby() {
         <article className="card card-padding battle-lobby-card">
           <span className="battle-step">02</span>
           <h2>加入朋友的对局</h2>
-          <p>输入对方分享的房间 ID。</p>
+          <p>输入对方分享的四位房间码。</p>
           <input
             className="battle-code-input"
+            inputMode="numeric"
+            maxLength={4}
+            pattern="[0-9]{4}"
             value={battleId}
-            onChange={(event) => setBattleId(event.target.value)}
-            placeholder="粘贴房间 ID"
-            aria-label="房间 ID"
+            onChange={(event) => setBattleId(event.target.value.replace(/\D/g, '').slice(0, 4))}
+            placeholder="粘贴四位房间码"
+            aria-label="四位房间码"
           />
-          <button type="button" className="button button-secondary button-block" disabled={busy || !battleId.trim()} onClick={() => void join()}>
+          <button type="button" className="button button-secondary button-block" disabled={busy || battleId.length !== 4} onClick={() => void join()}>
             加入对局
           </button>
         </article>

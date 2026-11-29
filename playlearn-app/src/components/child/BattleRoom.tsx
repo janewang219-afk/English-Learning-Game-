@@ -19,7 +19,7 @@ function PlayerCard({ player, current }: { player: BattlePlayerView; current: bo
   );
 }
 
-function ResultView({ battle }: { battle: NonNullable<ReturnType<typeof useBattleRoom>['battle']> }) {
+function ResultView({ battle, rematch }: { battle: NonNullable<ReturnType<typeof useBattleRoom>['battle']>; rematch: () => Promise<void> }) {
   const result = battle.result;
   if (!result) return null;
   const winner = result.winnerParticipantId ? result.scores.find((score) => score.participantId === result.winnerParticipantId) : null;
@@ -31,14 +31,14 @@ function ResultView({ battle }: { battle: NonNullable<ReturnType<typeof useBattl
       <div className="battle-final-scores">
         {result.scores.map((score) => <div key={score.participantId}><span>{score.avatar} {score.nickname}</span><strong>{score.score} 分</strong></div>)}
       </div>
-      <Link href="/battle" className="button button-block">再来一局</Link>
-      <Link href="/theme-map" className="button button-ghost button-block">返回地图</Link>
+      <button type="button" onClick={() => void rematch()} className="button button-block">再来一局</button>
+      <Link href="/theme-map" className="button button-ghost button-block">回到主页</Link>
     </section>
   );
 }
 
 export default function BattleRoom({ battleId }: { battleId: string }) {
-  const { battle, currentPlayerId, secondsLeft, loading, error, setReady, answer, leave } = useBattleRoom(battleId);
+  const { battle, currentPlayerId, secondsLeft, loading, error, setReady, answer, leave, begin, rematch } = useBattleRoom(battleId);
   const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
   const [leaving, setLeaving] = useState(false);
 
@@ -46,13 +46,15 @@ export default function BattleRoom({ battleId }: { battleId: string }) {
     setSelectedOptionId(null);
   }, [battle?.currentRound]);
 
+  useEffect(() => { if (error) setSelectedOptionId(null); }, [error]);
+
   const me = useMemo(() => battle?.players.find((player) => player.participantId === currentPlayerId) ?? null, [battle?.players, currentPlayerId]);
   const opponent = useMemo(() => battle?.players.find((player) => player.participantId !== currentPlayerId) ?? null, [battle?.players, currentPlayerId]);
 
   if (loading && !battle) return <ChildScreen navigation={false}><p className="battle-loading">正在连接对战房间…</p></ChildScreen>;
-  if (!battle) return <ChildScreen navigation={false}><section className="card card-padding battle-error"><h1>无法进入对局</h1><p>{error || '请检查房间 ID 或登录状态。'}</p><Link href="/battle" className="button button-block">返回对战大厅</Link></section></ChildScreen>;
+  if (!battle) return <ChildScreen navigation={false}><section className="card card-padding battle-error"><h1>无法进入对局</h1><p>{error || '请检查房间码后重试。'}</p><Link href="/battle" className="button button-block">返回对战大厅</Link></section></ChildScreen>;
 
-  if (battle.status === 'completed') return <ChildScreen navigation={false}><ResultView battle={battle} /></ChildScreen>;
+  if (battle.status === 'completed') return <ChildScreen navigation={false}>{error ? <p role="alert">{error}</p> : null}<ResultView battle={battle} rematch={rematch} /></ChildScreen>;
 
   const handleLeave = async () => {
     setLeaving(true);
@@ -64,12 +66,12 @@ export default function BattleRoom({ battleId }: { battleId: string }) {
     <ChildScreen navigation={false} className="battle-screen">
       <section className="battle-topbar">
         <Link href="/battle" className="button button-ghost button-small">← 大厅</Link>
-        <span className="battle-room-id">房间 {battle.id.slice(0, 8)}</span>
+        <span className="battle-room-id">房间 {battle.roomCode}</span>
         <button type="button" className="button button-ghost button-small" disabled={leaving} onClick={() => void handleLeave()}>退出</button>
       </section>
 
       <section className="battle-scoreboard card">
-        <PlayerCard player={battle.players[0]} current={battle.players[0]?.participantId === currentPlayerId} />
+        <PlayerCard player={me ?? battle.players[0]} current={Boolean(me)} />
         <div className="battle-vs" aria-hidden="true">VS</div>
         {opponent ? <PlayerCard player={opponent} current={false} /> : <div className="battle-wait-opponent">等待对手加入…</div>}
       </section>
@@ -81,9 +83,10 @@ export default function BattleRoom({ battleId }: { battleId: string }) {
           <span className="battle-ready-icon" aria-hidden="true">🌟</span>
           <p className="eyebrow">房间已创建</p>
           <h1>{opponent ? '两位玩家都准备好了吗？' : '等待第二位玩家加入'}</h1>
-          <p>{opponent ? '双方点击准备后，系统会统一开始第一回合。' : '把下面的房间 ID 分享给朋友。'}</p>
-          <code className="battle-share-code">{battle.id}</code>
-          {me ? <button type="button" className={`button button-block${me.ready ? ' button-secondary' : ''}`} onClick={() => void setReady(!me.ready)}>{me.ready ? '取消准备' : '我准备好了'}</button> : null}
+          <p>{opponent ? '双方准备后，任意一方点击开始对战。' : '把下面的四位房间码分享给朋友。'}</p>
+          <code className="battle-share-code">{battle.roomCode}</code>
+          {me ? <button type="button" className={`button button-block${me.ready ? ' button-secondary' : ''}`} onClick={() => void setReady(!me.ready)}>{me.ready ? '取消准备' : '准备'}</button> : null}
+          <button type="button" className="button button-block" disabled={battle.players.length !== 2 || !battle.players.every(p => p.ready && !p.left)} onClick={() => void begin()}>开始对战</button>
         </section>
       ) : (
         <section className="battle-question-panel">

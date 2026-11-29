@@ -1,3 +1,4 @@
+import { loadTextbookQuestions } from '@/server/content/questions';
 import { randomInt, randomUUID } from 'node:crypto';
 import { BattleStatus as PrismaBattleStatus, Prisma, type BattleMatch, type BattleRound } from '@prisma/client';
 import type {
@@ -139,48 +140,15 @@ function promptForGameType(gameType: string): string {
  * 在双方 ready 的同一个事务中调用。题目顺序、选项顺序和 opaque option id
  * 都在这里生成并持久化，后续请求绝不重新抽题。
  */
-function buildRoundSpecs(level: LevelWithItems): RoundSpec[] {
-  const items = level.learningItems.map(({ learningItem }) => learningItem);
-  const itemById = new Map(items.map((item) => [item.id, item]));
-  const order = shuffle(items);
-  const specs: RoundSpec[] = [];
-
-  for (let index = 0; index < BATTLE_TOTAL_ROUNDS; index += 1) {
-    const item = order[index % order.length];
-    const distractors = item.distractorIds
-      .map((itemId) => itemById.get(itemId))
-      .filter((candidate): candidate is (typeof items)[number] => Boolean(candidate));
-    const fallback = shuffle(items.filter((candidate) => candidate.id !== item.id));
-    const pool = Array.from(new Map([item, ...distractors, ...fallback].map((candidate) => [candidate.id, candidate])).values());
-    const selected = shuffle(pool.slice(0, Math.min(4, pool.length)));
-    if (!selected.some((candidate) => candidate.id === item.id)) {
-      selected[selected.length - 1] = item;
-    }
-
-    const optionEntries = shuffle(selected).map((candidate) => ({
-      candidate,
-      option: {
-        id: randomUUID(),
-        label: candidate.word,
-        imageUrl: candidate.imageUrl,
-        audioUrl: candidate.audioUrl,
-      },
-    }));
-    const options = optionEntries.map((entry) => entry.option);
-    const correctOption = optionEntries.find((entry) => entry.candidate.id === item.id)?.option;
-    if (!correctOption) throw new Error('battle question generation failed');
-
-    specs.push({
-      roundNo: index + 1,
-      itemId: item.id,
-      prompt: level.id === 'battle-vocabulary'
-        ? `选出“${({ cat: '猫', dog: '狗', bird: '鸟', rabbit: '兔子', fish: '鱼', mouse: '老鼠', window: '窗户', lamp: '灯', sofa: '沙发' } as Record<string, string>)[item.id] ?? item.word}”对应的英文单词`
-        : promptForGameType(level.gameType),
-      options,
-      correctOptionId: correctOption.id,
-    });
-  }
-  return specs;
+async function buildRoundSpecs(level: LevelWithItems): Promise<RoundSpec[]> {
+  const textbookQuestions = await loadTextbookQuestions();
+  const pool = textbookQuestions.filter(q => q.options && typeof q.answer === 'string' && /^[A-D]$/.test(q.answer));
+  return shuffle(pool).slice(0, BATTLE_TOTAL_ROUNDS).map((q, index) => {
+    const choices = q.options!.map((label, i) => ({ id: randomUUID(), label, imageUrl: '', audioUrl: '', correct: String.fromCharCode(65 + i) === q.answer }));
+    const correctOptionId = choices.find(o => o.correct)!.id;
+    const context = q.section === 'reading' ? textbookQuestions.find(item => item.unit_no === q.unit_no && item.section === 'reading' && item.question_type === 'true_false')?.prompt.split(/\(1\)/)[0] : '';
+    return { roundNo: index + 1, itemId: q.id, prompt: [context, q.audio_script, q.prompt].filter(Boolean).join('\n\n'), options: choices.map(({ correct, ...option }) => option), correctOptionId };
+  });
 }
 
 function parseOptions(value: Prisma.JsonValue): StoredOption[] {
@@ -351,6 +319,7 @@ function toBattleView(battle: BattleWithState): BattleView {
 
   return {
     id: battle.id,
+    roomCode: battle.roomCode ?? battle.id.slice(0, 4),
     levelId: battle.levelId,
     status: battle.status,
     totalRounds: battle.totalRounds,
@@ -370,10 +339,11 @@ function toBattleView(battle: BattleWithState): BattleView {
 export async function createBattle(childProfileId: string, levelId: string): Promise<BattleView> {
   await assertChildProfile(childProfileId);
   await loadLevel(levelId);
-  const battle = await prisma.$transaction(async (transaction) => {
+  const battle = await runBattleTransaction(async (transaction) => {
     const created = await transaction.battleMatch.create({
       data: {
         levelId,
+        roomCode: String(randomInt(1000, 10000)),
         totalRounds: BATTLE_TOTAL_ROUNDS,
         roundDurationSec: roundDurationSec(),
       },
@@ -382,11 +352,16 @@ export async function createBattle(childProfileId: string, levelId: string): Pro
       data: { battleId: created.id, childProfileId, slot: 0 },
     });
     return created;
-  });
+  }, true);
   return getBattleState(battle.id, childProfileId);
 }
 
 export async function joinBattle(childProfileId: string, battleId: string): Promise<BattleView> {
+  if (/^\d{4}$/.test(battleId)) {
+    const room = await prisma.battleMatch.findUnique({ where: { roomCode: battleId }, select: { id: true } });
+    if (!room) throw notFound('房间不存在');
+    battleId = room.id;
+  }
   validateBattleId(battleId);
   await assertChildProfile(childProfileId);
   await runBattleTransaction(async (transaction) => {
@@ -425,9 +400,6 @@ export async function joinBattle(childProfileId: string, battleId: string): Prom
 
 export async function setBattleReady(childProfileId: string, battleId: string, ready: boolean): Promise<BattleView> {
   validateBattleId(battleId);
-  const level = ready ? await loadLevelForBattle(battleId) : null;
-  const specs = level ? buildRoundSpecs(level) : null;
-
   await runBattleTransaction(async (transaction) => {
     const participant = await transaction.battleParticipant.findFirst({
       where: { battleId, childProfileId },
@@ -445,13 +417,24 @@ export async function setBattleReady(childProfileId: string, battleId: string, r
       where: { id: participant.id },
       data: { readyAt: ready ? now : null, lastSeenAt: now },
     });
-    if (!ready || !specs) return;
+  });
+  return getBattleState(battleId, childProfileId);
+}
 
+export async function beginBattle(childProfileId: string, battleId: string): Promise<BattleView> {
+  validateBattleId(battleId);
+  const specs = await buildRoundSpecs(await loadLevelForBattle(battleId));
+  await runBattleTransaction(async transaction => {
+    const participant = await transaction.battleParticipant.findFirst({ where: { battleId, childProfileId, leftAt: null }, include: { battle: true } });
+    if (!participant) throw forbidden('你不属于此对局');
+    if (participant.battle.status === 'active') return;
+    if (participant.battle.status !== 'waiting') throw conflict('对局已结束');
+    const now = new Date();
     const participants = await transaction.battleParticipant.findMany({
       where: { battleId, leftAt: null },
       orderBy: { slot: 'asc' },
     });
-    if (participants.length !== 2 || participants.some((entry) => !entry.readyAt)) return;
+    if (participants.length !== 2 || participants.some((entry) => !entry.readyAt)) throw conflict('双方准备后才能开始');
 
     // 只有拿到 waiting -> active 这次条件更新的事务可以开局，避免双 ready 并发重复建回合。
     const claimed = await transaction.battleMatch.updateMany({
@@ -611,6 +594,20 @@ export async function leaveBattle(childProfileId: string, battleId: string): Pro
         winnerParticipantId: opponent?.id ?? null,
       },
     });
+  });
+  return getBattleState(battleId, childProfileId);
+}
+
+export async function rematchBattle(childProfileId: string, battleId: string): Promise<BattleView> {
+  validateBattleId(battleId);
+  await runBattleTransaction(async tx => {
+    const player = await tx.battleParticipant.findFirst({ where: { battleId, childProfileId, leftAt: null }, include: { battle: true } });
+    if (!player) throw forbidden();
+    if (player.battle.status === 'waiting') return;
+    if (player.battle.status !== 'completed') throw conflict('请先完成本局');
+    await tx.battleRound.deleteMany({ where: { battleId } });
+    await tx.battleParticipant.updateMany({ where: { battleId }, data: { readyAt: null, score: 0 } });
+    await tx.battleMatch.update({ where: { id: battleId }, data: { status: 'waiting', currentRound: 0, startedAt: null, endedAt: null, currentRoundStartedAt: null, currentRoundDeadlineAt: null, winnerParticipantId: null } });
   });
   return getBattleState(battleId, childProfileId);
 }

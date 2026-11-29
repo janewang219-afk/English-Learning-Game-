@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { BattleView } from '@/types';
+import { DEMO_PROFILES } from '@/lib/demo-data';
 
 const TOKEN_KEYS = ['playlearn-battle-guest-token'];
 
@@ -61,6 +62,8 @@ export interface UseBattleRoom {
   setReady: (ready: boolean) => Promise<void>;
   answer: (roundNo: number, optionId: string) => Promise<void>;
   leave: () => Promise<void>;
+  begin: () => Promise<void>;
+  rematch: () => Promise<void>;
 }
 
 export function useBattleRoom(battleId: string): UseBattleRoom {
@@ -91,7 +94,7 @@ export function useBattleRoom(battleId: string): UseBattleRoom {
   }, [refresh]);
 
   useEffect(() => {
-    if (!battle || battle.status === 'completed' || battle.status === 'cancelled') return undefined;
+    if (!battle || battle.status === 'cancelled') return undefined;
     const timer = window.setInterval(() => {
       setNow(Date.now());
       void refresh();
@@ -114,6 +117,9 @@ export function useBattleRoom(battleId: string): UseBattleRoom {
     body: JSON.stringify({ ready }),
   })), [battleId, mutate]);
 
+  const begin = useCallback(() => mutate(() => battleRequest(`/api/battles/${encodeURIComponent(battleId)}/begin`, { method: 'POST' })), [battleId, mutate]);
+  const rematch = useCallback(() => mutate(() => battleRequest(`/api/battles/${encodeURIComponent(battleId)}/rematch`, { method: 'POST' })), [battleId, mutate]);
+
   const answer = useCallback((roundNo: number, optionId: string) => mutate(() => battleRequest(`/api/battles/${encodeURIComponent(battleId)}/answers`, {
     method: 'POST',
     body: JSON.stringify({ roundNo, optionId }),
@@ -132,13 +138,21 @@ export function useBattleRoom(battleId: string): UseBattleRoom {
     ? Math.max(0, Math.ceil((new Date(battle.currentRoundDeadlineAt).getTime() - now) / 1000))
     : null;
 
-  return { battle, currentPlayerId, secondsLeft, loading, error, refresh, setReady, answer, leave };
+  return { battle, currentPlayerId, secondsLeft, loading, error, refresh, setReady, answer, leave, begin, rematch };
 }
 
+async function syncProfile() {
+  let id = 'star';
+  try { id = JSON.parse(window.localStorage.getItem('playlearn-demo-state-v1') || '{}').currentChildId || id; } catch {}
+  const profile = DEMO_PROFILES.find(p => p.id === id) ?? DEMO_PROFILES[0];
+  await battleRequest('/api/battles/profile', { method: 'POST', body: JSON.stringify({ nickname: profile.nickname, avatar: profile.avatar }) });
+}
 export async function createBattle(levelId: string): Promise<BattleView> {
+  await syncProfile();
   return battleRequest('/api/battles', { method: 'POST', body: JSON.stringify({ levelId }) });
 }
 
 export async function joinBattle(battleId: string): Promise<BattleView> {
+  await syncProfile();
   return battleRequest(`/api/battles/${encodeURIComponent(battleId)}/join`, { method: 'POST', body: '{}' });
 }

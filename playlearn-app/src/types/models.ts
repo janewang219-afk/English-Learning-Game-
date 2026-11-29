@@ -192,6 +192,7 @@ export interface BattleResult {
 }
 
 export interface BattleView {
+  roomCode: string;
   id: string;
   levelId: string;
   status: BattleStatus;
